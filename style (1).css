@@ -1,1 +1,186 @@
+:root {
+    --bg: #0b0f19;
+    --surface: #161d2f;
+    --text: #f1f5f9;
+    --muted: #94a3b8;
+    --accent: #8b5cf6;
+    --accent-hover: #7c3aed;
+}
+
+body.claro {
+    --bg: #f8fafc;
+    --surface: #ffffff;
+    --text: #0f172a;
+    --muted: #475569;
+    --accent: #6d28d9;
+    --accent-hover: #5b21b6;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+header {
+    background-color: var(--surface);
+    text-align: center;
+    padding: 32px 20px;
+    border-bottom: 2px solid rgba(139, 92, 246, 0.3);
+}
+
+header h1 {
+    font-size: 28px;
+    margin-bottom: 6px;
+}
+
+header p {
+    color: var(--muted);
+    margin-bottom: 20px;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+button {
+    background-color: var(--surface);
+    color: var(--text);
+    border: 1px solid var(--accent);
+    padding: 10px 18px;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:hover, button.aba.ativa {
+    background-color: var(--accent);
+    color: #ffffff;
+}
+
+main {
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+.painel {
+    display: none;
+}
+
+.painel.ativo {
+    display: block;
+}
+
+h2 {
+    margin-bottom: 20px;
+    border-left: 4px solid var(--accent);
+    padding-left: 12px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+}
+
+.card, .artigo, .quiz-box {
+    background-color: var(--surface);
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+.card img {
+    width: 100%;
+    height: 185px;
+    object-fit: cover;
+}
+
+.info {
+    padding: 20px;
+}
+
+.badge {
+    display: inline-block;
+    background-color: rgba(139, 92, 246, 0.2);
+    color: var(--accent);
+    font-size: 12px;
+    font-weight: bold;
+    padding: 4px 10px;
+    border-radius: 12px;
+    margin-bottom: 10px;
+}
+
+.info h3, .artigo h3 {
+    margin-bottom: 10px;
+}
+
+.info p, .artigo p {
+    color: var(--muted);
+    margin-bottom: 14px;
+}
+
+.artigo {
+    padding: 24px;
+}
+
+.artigo img {
+    width: 100%;
+    max-height: 280px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 18px;
+}
+
+.oculto {
+    display: none;
+}
+
+.quiz-box {
+    padding: 28px;
+}
+
+#pergunta-texto {
+    font-size: 19px;
+    font-weight: 600;
+    margin-bottom: 18px;
+}
+
+.opcoes {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 18px;
+}
+
+.opcao-btn {
+    text-align: left;
+    width: 100%;
+}
+
+#resultado-quiz {
+    font-weight: bold;
+    margin-bottom: 16px;
+    color: var(--accent);
+}
+
+.rodape-quiz {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
 
