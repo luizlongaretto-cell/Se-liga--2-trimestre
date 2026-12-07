@@ -1,1 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portal Cosmos & Ciência</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Portal Cosmos & Ciência</h1>
+        <p>Exploração espacial, notícias, artigos e desafio interativo</p>
+        <nav>
+            <button class="aba ativa" data-alvo="noticias">Notícias</button>
+            <button class="aba" data-alvo="artigos">Artigos</button>
+            <button class="aba" data-alvo="quiz">Quiz Espacial</button>
+            <button id="btn-modo">Alternar Modo</button>
+        </nav>
+    </header>
+
+    <main>
+        <!-- SEÇÃO 1: NOTÍCIAS COM IMAGENS -->
+        <section id="noticias" class="painel ativo">
+            <h2>Notícias do Espaço</h2>
+            <div class="cards">
+                <article class="card">
+                    <img src="https://unsplash.com" alt="Planeta Terra visto do espaço">
+                    <div class="info">
+                        <span class="badge">Órbita</span>
+                        <h3>Novos satélites monitoram o clima global</h3>
+                        <p>Sensores de alta precisão enviam imagens em tempo real para prever tempestades e acompanhar florestas.</p>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <img src="https://unsplash.com" alt="Superfície de Marte">
+                    <div class="info">
+                        <span class="badge">Marte</span>
+                        <h3>Rovers encontram novas pistas de água antiga</h3>
+                        <p>Rochas analisadas em crateras marcianas mostram minerais que se formam apenas na presença de água líquida.</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- SEÇÃO 2: ARTIGOS INTERATIVOS -->
+        <section id="artigos" class="painel">
+            <h2>Artigo Científico</h2>
+            <article class="artigo">
+                <img src="https://unsplash.com" alt="Nebulosa no espaço profundo">
+                <h3>O que são as Nebulosas e como nascem as estrelas?</h3>
+                <p>Nebulosas são imensas nuvens de poeira e gás espalhadas pelo espaço interestelar, funcionando como verdadeiros berçários estelares.</p>
+                <p id="conteudo-oculto" class="oculto">Com o passar de milhões de anos, a força da gravidade puxa esse gás e poeira para o centro. Quando a pressão e a temperatura ficam extremas, inicia-se a fusão nuclear e uma nova estrela começa a brilhar.</p>
+                <button id="btn-expandir">Continuar lendo</button>
+            </article>
+        </section>
+
+        <!-- SEÇÃO 3: JOGO INTERATIVO (QUIZ) -->
+        <section id="quiz" class="painel">
+            <h2>Jogo Interativo: Quiz do Universo</h2>
+            <div class="quiz-box">
+                <p id="pergunta-texto">Carregando pergunta...</p>
+                <div id="opcoes-container" class="opcoes"></div>
+                <p id="resultado-quiz"></p>
+                <div class="rodape-quiz">
+                    <span>Pontuação: <strong id="pontos">0</strong></span>
+                    <button id="btn-proxima" class="oculto">Próxima Pergunta</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="main.js"></script>
+</body>
+</html>
 
